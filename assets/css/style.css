@@ -1,0 +1,214 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(197, 197, 240);
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 10px 0px;
+    color: white;
+    
+}
+.logo img{
+    border: 1px solid red;
+    height: 40px;
+    width: 65px;
+    border-radius: 50%;
+}
+.nav-link{
+    display: flex;
+    list-style: none;
+
+}
+.nav-link li{
+    margin-left: 10px;
+}
+.nav-link a{
+    color: white;
+    background-color: purple;
+    font-size: 25px;
+    text-decoration: none;
+    border-radius: 10%;
+    
+    
+}
+.container{
+    width: 50%;
+    height: 200px;
+    padding: 20px;
+    background-image: url(../images/images.jpg);
+    border: 10px solid red;
+    margin-top: 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: contain;
+}
+.car{
+    font-size: large;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+.contain{
+    width: 50%;
+    height: 200px;
+    padding: 20px;
+    border-radius: 30%;
+    box-shadow: 4px 4px 8px blue;
+    background-image: url(../images/airline.jpg);
+    border: 10px solid red;
+    margin-top: 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: contain;
+}
+.Jet{
+    font-size: larger;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+.camera{
+    width: 50%;
+    height: 200px;
+    padding: 20px;
+    background-image: url(../images/cam.jpg);
+    border: 10px solid red;
+    margin-top: 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: contain;
+}
+.cam{
+    font-size: large;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+footer{
+    background-color: black;
+    color: blue;
+    text-align: center;
+}
+.calculator{
+    width: 50%;
+    height: 250px;
+    padding: 20px;
+    background-image: url(../images/Untitled.jpg);
+    border: 10px solid red;
+    margin-top: 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: contain;
+}
+.calc{
+    font-size: large;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+.briefcase{
+     width: 60%;
+    height: 250px;
+    padding: 20px;
+    background-image: url(../images/img.jpg);
+    border: 10px solid red;
+    margin-top: 20px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    object-fit: contain;
+}
+.brief{
+    font-size: large;
+    text-decoration: underline;
+    margin-bottom: 20px;
+}
+.customer-table{
+    width:100%;
+}
+.customer-table, th,td{
+    border: 1px solid red;
+    border-collapse: collapse;
+
+}
+.customer-table thead th{
+    background-color: green;
+    color: white;
+    padding: 20px;
+}
+.customer-table tbody td{
+    padding: 20px;
+    text-align: center;
+
+}
+.caption{
+
+    font-size: 50px;
+    font-weight: bold;
+    text-align: center;
+}
+.customer-table tbody td:hover{
+    background-color: #333;
+    color: blue;
+    cursor: pointer;
+}
+
+.allow{
+     margin-bottom: 30px;
+}
+.customer-table thead th:hover{
+    background-color: #333;
+    color: blueviolet;
+}
+fieldset{
+    width: 50%;
+    height: 150px;
+}
+.meta{
+    margin-top: 12px;
+}
+.mett{
+    margin-top: 12px
+}
+.ME{
+    margin-top: 20PX;
+    background-color: black;
+    color: blue;
+}
+.bigs{
+   margin: 50px;
+   height: auto;
+   padding: 30px;
+   text-align: center;
+   border: 1px solid red;
+   
+   border-radius: 20%;
+}
+.p{
+    background-color: purple;
+    color: aliceblue;
+    margin-top: 100px;
+}
+header{
+    background-color: rgb(6, 2, 49);
+    padding:20px;
+    color: white;
+    margin-bottom: 40px
+   
+}
+
+header div input:focus{
+    background-color: rgb(124, 16, 247);
+}
+.header{
+    max-width: 500px;
+    margin: 0px 0px 20px 20px;
+    padding: 10px;
+    color: blue;
+    background-color: rgb(34, 0, 128);
+    box-shadow: 10px 10px 5px red;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-radius: 10px;
+}
